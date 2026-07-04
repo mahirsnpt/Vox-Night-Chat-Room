@@ -1,0 +1,6 @@
+{
+  "name": "Vox Nights",
+  "description": "A group voice chat platform where users join live voice chat rooms with a vibrant nightlife theme, wallets, gifts, and live audio interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
